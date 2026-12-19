@@ -1,0 +1,6 @@
+body{margin:0;font-family:Georgia,serif;background:linear-gradient(#2d2369,#0a0a1e);color:#f5eed8;min-height:100vh}
+main{max-width:720px;margin:0 auto;padding:64px 24px;line-height:1.6}
+h1{font-weight:normal;font-size:2.6em;margin:.2em 0}
+a{color:#c8bef0}
+img{width:120px;border-radius:50%}
+.small{font-family:system-ui,sans-serif;font-size:.9em;color:#c8bef0}
