@@ -2,5 +2,15 @@ body{margin:0;font-family:Georgia,serif;background:linear-gradient(#2d2369,#0a0a
 main{max-width:720px;margin:0 auto;padding:64px 24px;line-height:1.6}
 h1{font-weight:normal;font-size:2.6em;margin:.2em 0}
 a{color:#c8bef0}
-img{width:120px;border-radius:50%}
+
 .small{font-family:system-ui,sans-serif;font-size:.9em;color:#c8bef0}
+
+nav{display:flex;gap:24px;justify-content:center;padding:18px;font-family:system-ui,sans-serif;font-size:.95em;background:rgba(0,0,0,.25)}
+nav a{color:#f5eed8;text-decoration:none}
+.logo{width:120px;border-radius:50%}
+h2{font-weight:normal;font-size:1.3em;margin-top:1.6em;color:#fff3d6}
+.ytbtn{display:inline-flex;align-items:center;gap:12px;background:#fff;color:#0f0f0f;padding:10px 18px;border-radius:24px;text-decoration:none;font-family:system-ui,sans-serif;font-weight:600}
+.box{background:rgba(255,255,255,.07);border-radius:12px;padding:8px 20px;margin-top:28px}
+footer{text-align:center;padding:24px;font-family:system-ui,sans-serif;font-size:.8em;color:#b8b0dd}
+footer a{color:#d6cff5}
+code{font-size:.85em}

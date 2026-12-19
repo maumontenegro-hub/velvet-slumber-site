@@ -1,23 +1,43 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Privacy Policy · Velvet Slumber</title><link rel="stylesheet" href="style.css"></head>
-<body><main>
+<body>
+<nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+<main>
 <h1>Privacy Policy</h1>
 <p class="small">Last updated: December 19, 2026</p>
-<p>Velvet Slumber operates a private, internal application ("the App") that uses the YouTube API Services
-solely to upload videos to the Velvet Slumber YouTube channel owned by the operator. The App is not offered to the public.</p>
-<h2>Information we access</h2>
-<p>The App requests only the <code>youtube.upload</code> permission for the channel owner's own Google account.
-It does not access, collect, store or share any data about viewers or other users.</p>
-<h2>How information is used and stored</h2>
-<p>The OAuth credentials are stored as encrypted secrets and are used only to upload videos, titles, descriptions and thumbnails
-to our own channel. No personal data is sold or shared with third parties.</p>
-<h2>YouTube and Google</h2>
-<p>The App uses YouTube API Services. By using it you are also bound by the
-<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the
-<a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
-Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">Google security settings</a>.</p>
-<h2>Contact</h2>
-<p>Questions about this policy: contact us through the <a href="https://www.youtube.com/@VelvetSlumber-i8q/about">channel's About page</a>.</p>
-<p><a href="index.html">← Back</a></p>
-</main></body></html>
+<p>This Privacy Policy describes how Velvet Slumber Uploader ("the App"), operated by Velvet Slumber, handles information.
+The App is a private, internal tool used only by the owner of the Velvet Slumber YouTube channel.</p>
+
+<h2>1. Use of YouTube API Services</h2>
+<p>The App uses the <strong>YouTube API Services</strong> (YouTube Data API v3) to upload videos and set video thumbnails on our own YouTube channel.
+By using the App you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+
+<h2>2. Google Privacy Policy</h2>
+<p>Because the App uses YouTube API Services, the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>
+(https://policies.google.com/privacy) also applies.</p>
+
+<h2>3. Information we access, collect and store</h2>
+<p>The App requests only the <code>https://www.googleapis.com/auth/youtube.upload</code> permission for the channel owner's own Google account.
+It does not access, collect, store or analyze any data about viewers, other users or other channels.
+The only item stored is the OAuth refresh token, kept encrypted in GitHub Secrets, and the public IDs and titles of the videos we upload.</p>
+
+<h2>4. How information is used and shared</h2>
+<p>The OAuth token is used only to upload our own videos, titles, descriptions and thumbnails. We do not sell, share or disclose any information to third parties.
+The App does not use cookies and does not place tracking technologies on any device.</p>
+
+<h2>5. Revoking access</h2>
+<p>Access granted to the App can be revoked at any time through the Google security settings page:
+<a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>.</p>
+
+<h2>6. Data retention and deletion</h2>
+<p>Stored authorization data is deleted immediately when access is revoked or when the App is retired, and in any case within 7 days of a deletion request.
+Any API data we keep is refreshed or deleted at least every 30 days, as required by the YouTube API Services Developer Policies.
+To request deletion of any stored data, contact us through the <a href="https://www.youtube.com/@VelvetSlumber-i8q/about">channel's About page</a>.</p>
+
+<h2>7. Changes and contact</h2>
+<p>We may update this policy; the date above shows the latest version. Questions: contact us through the
+<a href="https://www.youtube.com/@VelvetSlumber-i8q/about">Velvet Slumber channel's About page</a>.</p>
+</main>
+<footer>© 2026 Velvet Slumber · <a href="index.html">Home</a> · <a href="terms.html">Terms of Service</a></footer>
+</body></html>
